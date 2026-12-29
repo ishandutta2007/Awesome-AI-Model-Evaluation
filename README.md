@@ -86,6 +86,7 @@ Open-source evaluation frameworks provide vendor-neutral, reproducible, and self
 | **[BIG-bench](https://github.com/google/BIG-bench)** | [![GitHub_Stars](https://img.shields.io/github/stars/google/BIG-bench?style=social&color=white)](https://github.com/google/BIG-bench/stargazers) | Apache-2.0 | Collaborative benchmark with 200+ distinct evaluation tasks testing reasoning, mathematics, logic, and obscure multilingual capabilities. |
 | **[AlpacaEval](https://github.com/tatsu-lab/alpaca_eval)** | [![GitHub_Stars](https://img.shields.io/github/stars/tatsu-lab/alpaca_eval?style=social&color=white)](https://github.com/tatsu-lab/alpaca_eval/stargazers) | Apache-2.0 | Fast, cost-effective automated evaluator for instruction-following language models, calibrated against human preference rankings. |
 | **[AgentCompass](https://github.com/open-compass/AgentCompass)** | [![GitHub_Stars](https://img.shields.io/github/stars/open-compass/AgentCompass?style=social&color=white)](https://github.com/open-compass/AgentCompass/stargazers) | Apache-2.0 | Unified evaluation infrastructure for multi-step agents. Integrates 30+ benchmarks across tool calling, trajectory recording, and failure modes. |
+| **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** | [![GitHub Stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=social)](https://github.com/neomundi-io/n8n-nodes-neomundi/stargazers) | MIT | Compare matching observations across n8n mission manifests with a local synthetic fixture. |
 
 ---
 
